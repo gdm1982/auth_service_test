@@ -10,7 +10,7 @@ from pydantic import BaseModel
 import os
 
 # Конфигурация
-SECRET_KEY = "lsdfhg94tya332r23-rjusdf"
+SECRET_KEY = "YouSecretKey"
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 DATABASE_URL = "postgresql://postgres:6363@localhost:5432/authdb"
